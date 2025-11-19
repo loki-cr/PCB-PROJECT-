@@ -1,0 +1,4 @@
+Added Component: Designator=P1(HDR1X2)
+Added Component: Designator=P2(HDR1X2)
+Change Net Name : Old Net Name=Net*LM358_4 New Net Name=GND
+Added Room: Name=1811
